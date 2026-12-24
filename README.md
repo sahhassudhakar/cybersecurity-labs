@@ -30,6 +30,8 @@ security concepts, network analysis, and defensive security exercises.
 |---|---|---|
 | TryHackMe | Offensive Security Intro | Completed |
 | TryHackMe | Defensive Security Intro | Completed |
+| What is Networking? | Networking | Completed |
+| Intro to LAN | Networking | Completed |
 
 ## Tools and Technologies
 
